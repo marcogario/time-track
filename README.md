@@ -84,5 +84,7 @@ NOTE: There are a few ambiguities around CSV and delimiters that tend to be impl
 
 ## Installation
 
-* SDK 6.0 (`sudo apt install dotnet-sdk-6.0`)
+* .NET SDK 10 (LTS) — see [global.json](global.json) for the pinned version
+  (e.g. `sudo apt install dotnet-sdk-10.0`)
 * Build the release: `dotnet build --configuration Release`
+* Run the tests: `dotnet test`
